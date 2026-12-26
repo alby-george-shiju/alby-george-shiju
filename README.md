@@ -1,8 +1,4 @@
-<img width="761" height="258" alt="ezgif com-resize" src="https://github.com/user-attachments/assets/f9006c9c-7906-471a-a1be-6c1da2959167" />
-
-
-
-
+<img src="https://github.com/user-attachments/assets/eb2916db-a6bd-46f6-9e99-8a75e67f1ea4" alt="Dino game" width="100%">
 **Junior Cloud & DevOps Engineer | AWS Certified Solutions Architect – Associate**
 
 📍 India (open to relocating to UAE / GCC)  
