@@ -1,5 +1,6 @@
 <img src="https://github.com/user-attachments/assets/eb2916db-a6bd-46f6-9e99-8a75e67f1ea4" alt="Dino game" width="100%">
-Junior Cloud & DevOps Engineer | AWS Certified Solutions Architect – Associate
+
+**Junior Cloud & DevOps Engineer | AWS Certified Solutions Architect – Associate**
 
 📍 India (open to relocating to UAE / GCC)  
 📧 [albygshiju@gmail.com](mailto:albygshiju@gmail.com)  
