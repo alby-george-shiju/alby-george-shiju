@@ -1,4 +1,4 @@
-[Screencast_20261226_175643.webm](https://github.com/user-attachments/assets/358e7146-2702-40ab-b82f-ea92a2900636)
+![Uploading Screencast_20261226_175643-ezgif.com-crop.gif…]()
 
 
 **Junior Cloud & DevOps Engineer | AWS Certified Solutions Architect – Associate**
