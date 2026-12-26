@@ -1,15 +1,30 @@
-# 💫 About Me:
-About Me<br>- 🔭 I'm currently working on Cloud & DevOps projects.<br>- 👯 I'm looking to collaborate on Cloud Computing, DevOps, and Automation projects.<br>- 🤝 I'm looking for help with Kubernetes, Terraform, and advanced AWS services.<br>- 🌱 I'm currently learning AWS, Azure, Kubernetes, Terraform, and CI/CD.<br>- 💬 Ask me about AWS, Linux, Docker, Git, GitHub Actions, and Cloud technologies.<br>- ⚡ Fun fact: I enjoy learning new technologies and solving real-world technical problems.
+[Screencast_20261226_175643.webm](https://github.com/user-attachments/assets/358e7146-2702-40ab-b82f-ea92a2900636)
 
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/albygeorgeshiju) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:albygshiju@gmail.com) 
+**Junior Cloud & DevOps Engineer | AWS Certified Solutions Architect – Associate**
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=alby-george-shiju&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=alby-george-shiju&theme=github_dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=alby-george-shiju&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+📍 India (open to relocating to UAE / GCC)  
+📧 [albygshiju@gmail.com](mailto:albygshiju@gmail.com)  
+🔗 [LinkedIn](https://linkedin.com/in/albygeorgeshiju)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+
+### 💫 About Me
+- 🔭 Working on Cloud & DevOps projects
+- 🌱 Learning advanced AWS, Kubernetes and Terraform
+- 💬 Ask me about AWS, Linux, Docker and GitHub Actions
+
+---
+
+### 💻 Tech Stack
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-5835CC?style=for-the-badge&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white) ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### 🏅 Certification
+- AWS Certified Solutions Architect – Associate (SAA-C03)
+
+---
+
+### 📊 Top Languages
+![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=alby-george-shiju&theme=github_dark&layout=compact)
