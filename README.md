@@ -1,4 +1,5 @@
-![Uploading Screencast_20261226_175643-ezgif.com-crop.gif…]()
+<img width="650" height="100" alt="Screencast_20261226_175643-ezgif com-crop" src="https://github.com/user-attachments/assets/842e9977-460a-47d7-b77b-f095dcccf02d" />
+
 
 
 **Junior Cloud & DevOps Engineer | AWS Certified Solutions Architect – Associate**
