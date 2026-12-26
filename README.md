@@ -27,5 +27,3 @@
 
 ---
 
-### 📊 Top Languages
-![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=alby-george-shiju&theme=github_dark&layout=compact)
